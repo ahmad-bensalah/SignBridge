@@ -49,23 +49,9 @@ In Tunisia, the deaf community often faces significant hurdles due to the lack o
 
 ## 🏗️ Technical Architecture
 
-```mermaid
-graph TD
-    UserA[Deaf User] -- "Signs (TSL)" --> S2T[Sign-to-Text Model]
-    S2T -- "Tunisian Text" --> TTS[Text-to-Speech Model]
-    TTS -- "Audio (Darija)" --> UserB[Hearing User]
-    
-    UserB -- "Speech (Darija)" --> STT[Speech-to-Text Model]
-    STT -- "Tunisian Text" --> T2S[Text-to-Sign Engine]
-    T2S -- "Animated Avatar" --> UserA
-    
-    subgraph "AI Core"
-    S2T
-    TTS
-    STT
-    T2S
-    end
-```
+<p align="center">
+  <img src="assets/architecture.gif" alt="Animated diagram, How SignBridge Connects Deaf and Hearing People: Tunisian Sign Language in, spoken Derja out, and back again, in real time." width="900">
+</p>
 
 ---
 
